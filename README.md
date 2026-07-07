@@ -64,4 +64,4 @@ Attendance now has a Download Excel button. The export is an Excel-compatible .x
 
 
 ## Percentage-based payroll deductions
-Payroll processing calculates employee PF as 12% of earned gross salary and employee ESI as 0.75% of earned gross salary. These deductions therefore reduce automatically when payable attendance days reduce gross earnings. Confirm statutory applicability and wage-base rules with a payroll professional before production use.
+Payroll processing calculates employee PF as 12% of earned Basic salary and employee ESI as 0.75% of earned gross salary. These deductions therefore reduce automatically when payable attendance days reduce gross earnings. Confirm statutory applicability and wage-base rules with a payroll professional before production use.
